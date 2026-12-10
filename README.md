@@ -73,20 +73,24 @@ tools that work offline, say what they do, and carry no dark patterns.
 <table>
 <tr><th align="left">Project</th><th align="left">What it is</th></tr>
 <tr>
-<td><a href="https://github.com/Soul-Ninja/nextwatch"><b>Nextwatch</b></a></td>
-<td>Anime discovery and release tracking with TMDB integration. Functional prototype; no public deployment yet.</td>
+<td><a href="https://github.com/Soul-Ninja/nextsaga"><b>Nextsaga</b></a></td>
+<td>Anime anticipation and live release radar with TMDB, MyAnimeList and AniList integrations. <a href="https://nextsaga.vercel.app">Visit the site</a>.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Soul-Ninja/nexus-zkvm"><b>Nexus-ZKVM</b></a></td>
+<td>Simulate-only Arbitrum DeFi trading agent with RISC Zero zero-knowledge policy proofs. <a href="https://soul-ninja.github.io/nexus-zkvm/">View backtest report</a>.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Soul-Ninja/sagebook"><b>Sagebook</b></a></td>
+<td>Mobile-first PWA for modular block-based recipes, smart scaling and hands-free cooking.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Soul-Ninja/Soul-Ninja.github.io"><b>Personal portfolio</b></a></td>
 <td>My portfolio and classified threat console. <a href="https://soul-ninja.github.io/">Visit the site</a>.</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Soul-Ninja/nexus-zkvm"><b>nexus-zkvm</b></a></td>
-<td>Source repository with apps, contracts and scripts. Project README pending.</td>
-</tr>
-<tr>
 <td><a href="https://github.com/Soul-Ninja/fdr-shield"><b>FDR Shield</b></a></td>
-<td>SIH 2026 team project for FDR document verification, maturity monitoring and renewal alerts.</td>
+<td>SIH 2026 team project for FDR document verification, maturity monitoring and renewal alerts. <a href="https://soul-ninja.github.io/fdr-shield/">Visit the site</a>.</td>
 </tr>
 </table>
 
