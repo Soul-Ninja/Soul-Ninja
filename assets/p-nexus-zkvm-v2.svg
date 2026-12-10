@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180" role="img" aria-label="Nexus-ZKVM — ZK DeFi agent">
+<title>Nexus-ZKVM — ZK DeFi agent</title>
+<rect width="600" height="180" fill="#0c0e13"/>
+<path d="M3.4 32.4 L3.4 0.0 L25.0 32.4 L25.0 0.0 M55.6 0.0 L34.0 0.0 L34.0 32.4 L55.6 32.4 M34.0 16.2 L51.3 16.2 M64.6 0.0 L86.2 32.4 M86.2 0.0 L64.6 32.4 M95.2 0.0 L95.2 32.4 L111.4 32.4 L116.8 27.0 L116.8 0.0 M147.4 0.0 L131.2 0.0 L125.8 5.4 L125.8 16.2 L147.4 16.2 L147.4 27.0 L142.0 32.4 L125.8 32.4 M156.4 16.2 L167.9 16.2 M176.9 0.0 L198.5 0.0 L176.9 32.4 L198.5 32.4 M207.5 0.0 L207.5 32.4 M229.1 0.0 L211.2 16.2 L229.1 32.4 M238.1 0.0 L248.9 32.4 L259.7 0.0 M268.7 32.4 L268.7 0.0 L282.2 17.3 L295.7 0.0 L295.7 32.4" transform="translate(34 48) skewX(-10)" fill="none" stroke="#0c0e13" stroke-width="12.5" stroke-linejoin="miter" stroke-miterlimit="2.2" stroke-linecap="square" />
+<path d="M3.4 32.4 L3.4 0.0 L25.0 32.4 L25.0 0.0 M55.6 0.0 L34.0 0.0 L34.0 32.4 L55.6 32.4 M34.0 16.2 L51.3 16.2 M64.6 0.0 L86.2 32.4 M86.2 0.0 L64.6 32.4 M95.2 0.0 L95.2 32.4 L111.4 32.4 L116.8 27.0 L116.8 0.0 M147.4 0.0 L131.2 0.0 L125.8 5.4 L125.8 16.2 L147.4 16.2 L147.4 27.0 L142.0 32.4 L125.8 32.4 M156.4 16.2 L167.9 16.2 M176.9 0.0 L198.5 0.0 L176.9 32.4 L198.5 32.4 M207.5 0.0 L207.5 32.4 M229.1 0.0 L211.2 16.2 L229.1 32.4 M238.1 0.0 L248.9 32.4 L259.7 0.0 M268.7 32.4 L268.7 0.0 L282.2 17.3 L295.7 0.0 L295.7 32.4" transform="translate(34 48) skewX(-10)" fill="none" stroke="#e8e3da" stroke-width="7.4" stroke-linejoin="miter" stroke-miterlimit="2.2" stroke-linecap="square" />
+<rect x="26" y="116" width="186.9" height="27" fill="#e8e3da" />
+<path d="M1.6 0.0 L12.0 0.0 L1.6 15.6 L12.0 15.6 M16.0 0.0 L16.0 15.6 M26.4 0.0 L17.8 7.8 L26.4 15.6 M39.2 0.0 L47.0 0.0 L49.5 2.6 L49.5 13.0 L47.0 15.6 L39.2 15.6 Z M63.9 0.0 L53.5 0.0 L53.5 15.6 L63.9 15.6 M53.5 7.8 L61.8 7.8 M78.3 0.0 L67.9 0.0 L67.9 15.6 M67.9 7.8 L76.2 7.8 M82.2 0.0 L82.2 15.6 M95.0 15.6 L95.0 2.6 L97.6 0.0 L105.4 0.0 L105.4 15.6 M95.0 9.3 L105.4 9.3 M119.8 0.0 L112.0 0.0 L109.4 2.6 L109.4 15.6 L119.8 15.6 L119.8 8.6 L115.1 8.6 M134.1 0.0 L123.8 0.0 L123.8 15.6 L134.1 15.6 M123.8 7.8 L132.1 7.8 M138.1 15.6 L138.1 0.0 L148.5 15.6 L148.5 0.0 M152.5 0.0 L162.9 0.0 M157.7 0.0 L157.7 15.6" transform="translate(38.4 122) skewX(-10)" fill="none" stroke="#0c0e13" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="2.2" stroke-linecap="square" />
+<g fill="none" stroke="#e8e3da" stroke-width="3" stroke-linejoin="miter">
+  <rect x="382" y="38" width="44" height="36"/>
+  <path d="M392 50H416M392 61H410"/>
+  <path d="M426 56H454V90H468"/>
+  <polygon points="486,62 510,90 486,118 462,90"/>
+  <path d="M510 90H530"/>
+  <rect x="530" y="54" width="46" height="72"/>
+  <path d="M540 70H566M540 82H560M540 112H566"/>
+</g>
+<g fill="none" stroke="#d4474e" stroke-width="4" stroke-linejoin="miter">
+  <rect x="382" y="106" width="44" height="36"/>
+  <path d="M426 124H454V90H462"/>
+  <path d="M542 97L549 104L563 88"/>
+</g>
+<g fill="#e8e3da" font-family="ui-monospace,Consolas,monospace" font-size="13" text-anchor="middle">
+  <text x="486" y="95">ZK</text>
+  <text x="404" y="129" fill="#d4474e">ARB</text>
+</g>
+<rect x="2.5" y="2.5" width="595" height="175" fill="none" stroke="#e8e3da" stroke-width="5"/>
+</svg>

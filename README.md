@@ -36,7 +36,7 @@ tools that work offline, say what they do, and carry no dark patterns.
   <img src="./assets/h-releases-smooth.gif" alt="Releases" width="100%" />
 </picture>
 
-<p><b>Selected work</b><br />Four projects across API security, applied AI, personal finance and systems programming.</p>
+<p><b>Selected work</b><br />Four projects across API security, zero-knowledge DeFi, personal finance and release tracking.</p>
 
 <table>
 <tr>
@@ -47,10 +47,10 @@ tools that work offline, say what they do, and carry no dark patterns.
 <a href="https://github.com/Soul-Ninja/APIGuard"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="APIGuard source" /></a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Soul-Ninja/Debunkit"><img src="./assets/p-debunkit-v2.svg" alt="Debunkit — fact checking" width="100%" /></a>
-<p>Checks headlines, articles and URLs against web evidence.<br />AI verdicts, source links and a local ML/NLP fallback.</p>
-<a href="https://debunk-it.vercel.app/"><img src="https://img.shields.io/badge/LAUNCH-d4474e?style=for-the-badge" alt="Launch Debunkit" /></a>
-<a href="https://github.com/Soul-Ninja/Debunkit"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="Debunkit source" /></a>
+<a href="https://github.com/Soul-Ninja/nexus-zkvm"><img src="./assets/p-nexus-zkvm-v2.svg" alt="Nexus-ZKVM — ZK DeFi agent" width="100%" /></a>
+<p>Simulate-only Arbitrum DeFi agent with RISC Zero zkVM proofs.<br />Proves every trade obeyed its hidden risk policy.</p>
+<a href="https://soul-ninja.github.io/nexus-zkvm/"><img src="https://img.shields.io/badge/LAUNCH-d4474e?style=for-the-badge" alt="Launch Nexus-ZKVM" /></a>
+<a href="https://github.com/Soul-Ninja/nexus-zkvm"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="Nexus-ZKVM source" /></a>
 </td>
 </tr>
 <tr>
@@ -61,9 +61,10 @@ tools that work offline, say what they do, and carry no dark patterns.
 <a href="https://github.com/Soul-Ninja/Ledgio"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="Ledgio source" /></a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Soul-Ninja/mash-os-project"><img src="./assets/p-mash-v2.svg" alt="MASH — educational Unix shell" width="100%" /></a>
-<p>A Unix shell in Python with real process execution.<br />Pipelines, job control and a live Linux process dashboard.</p>
-<a href="https://github.com/Soul-Ninja/mash-os-project"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="mash source" /></a>
+<a href="https://github.com/Soul-Ninja/nextsaga"><img src="./assets/p-nextsaga-v2.svg" alt="Nextsaga — anime release radar" width="100%" /></a>
+<p>Event-driven anime anticipation and live release radar.<br />Tracks TMDB, MyAnimeList and AniList in your local timezone.</p>
+<a href="https://nextsaga.vercel.app"><img src="https://img.shields.io/badge/LAUNCH-d4474e?style=for-the-badge" alt="Launch Nextsaga" /></a>
+<a href="https://github.com/Soul-Ninja/nextsaga"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="Nextsaga source" /></a>
 </td>
 </tr>
 </table>
@@ -73,12 +74,12 @@ tools that work offline, say what they do, and carry no dark patterns.
 <table>
 <tr><th align="left">Project</th><th align="left">What it is</th></tr>
 <tr>
-<td><a href="https://github.com/Soul-Ninja/nextsaga"><b>Nextsaga</b></a></td>
-<td>Anime anticipation and live release radar with TMDB, MyAnimeList and AniList integrations. <a href="https://nextsaga.vercel.app">Visit the site</a>.</td>
+<td><a href="https://github.com/Soul-Ninja/Debunkit"><b>Debunkit</b></a></td>
+<td>Checks headlines, articles and URLs against web evidence with AI verdicts and a local ML/NLP fallback. <a href="https://debunk-it.vercel.app/">Visit the site</a>.</td>
 </tr>
 <tr>
-<td><a href="https://github.com/Soul-Ninja/nexus-zkvm"><b>Nexus-ZKVM</b></a></td>
-<td>Simulate-only Arbitrum DeFi trading agent with RISC Zero zero-knowledge policy proofs. <a href="https://soul-ninja.github.io/nexus-zkvm/">View backtest report</a>.</td>
+<td><a href="https://github.com/Soul-Ninja/mash-os-project"><b>MASH</b></a></td>
+<td>Educational Unix shell in Python with real process execution, pipelines, job control and a live Linux process dashboard.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Soul-Ninja/sagebook"><b>Sagebook</b></a></td>
@@ -108,6 +109,8 @@ tools that work offline, say what they do, and carry no dark patterns.
 <img src="https://img.shields.io/badge/Java-e8e3da?style=for-the-badge&logo=openjdk&logoColor=d4474e" alt="Java" />
 <img src="https://img.shields.io/badge/JavaScript-e8e3da?style=for-the-badge&logo=javascript&logoColor=d4474e" alt="JavaScript" />
 <img src="https://img.shields.io/badge/TypeScript-e8e3da?style=for-the-badge&logo=typescript&logoColor=d4474e" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Rust-e8e3da?style=for-the-badge&logo=rust&logoColor=d4474e" alt="Rust" />
+<img src="https://img.shields.io/badge/Solidity-e8e3da?style=for-the-badge&logo=solidity&logoColor=d4474e" alt="Solidity" />
 <br />
 <img src="https://img.shields.io/badge/Flask-e8e3da?style=for-the-badge&logo=flask&logoColor=d4474e" alt="Flask" />
 <img src="https://img.shields.io/badge/FastAPI-e8e3da?style=for-the-badge&logo=fastapi&logoColor=d4474e" alt="FastAPI" />
@@ -129,8 +132,8 @@ tools that work offline, say what they do, and carry no dark patterns.
 </picture>
 
 <p>
-<img src="https://github-stats-extended.vercel.app/api?username=Soul-Ninja&show_icons=true&bg_color=0c0e13&title_color=d4474e&text_color=e8e3da&icon_color=d4474e&border_color=e8e3da" height="158" alt="GitHub stats for Soul-Ninja" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Soul-Ninja&layout=compact&bg_color=0c0e13&title_color=d4474e&text_color=e8e3da&border_color=e8e3da" height="158" alt="Most used languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=Soul-Ninja&show_icons=true&bg_color=0c0e13&title_color=d4474e&text_color=e8e3da&icon_color=d4474e&border_color=e8e3da&border_radius=0" height="158" alt="GitHub stats for Soul-Ninja" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Soul-Ninja&layout=compact&bg_color=0c0e13&title_color=d4474e&text_color=e8e3da&border_color=e8e3da&border_radius=0" height="158" alt="Most used languages" />
 </p>
 
 <br />
