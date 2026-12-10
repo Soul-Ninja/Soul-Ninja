@@ -132,8 +132,8 @@ tools that work offline, say what they do, and carry no dark patterns.
 </picture>
 
 <p>
-<img src="https://github-stats-extended.vercel.app/api?username=Soul-Ninja&show_icons=true&bg_color=0c0e13&title_color=d4474e&text_color=e8e3da&icon_color=d4474e&border_color=e8e3da&border_radius=0" height="158" alt="GitHub stats for Soul-Ninja" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Soul-Ninja&layout=compact&bg_color=0c0e13&title_color=d4474e&text_color=e8e3da&border_color=e8e3da&border_radius=0" height="158" alt="Most used languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=Soul-Ninja&show_icons=true&include_all_commits=true&count_private=true&bg_color=0c0e13&title_color=d4474e&text_color=e8e3da&icon_color=d4474e&border_color=e8e3da&border_radius=0" height="158" alt="GitHub stats for Soul-Ninja" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Soul-Ninja&layout=compact&count_private=true&hide=powershell&bg_color=0c0e13&title_color=d4474e&text_color=e8e3da&border_color=e8e3da&border_radius=0" height="158" alt="Most used languages" />
 </p>
 
 <br />
