@@ -72,34 +72,28 @@ tools that work offline, say what they do, and carry no dark patterns.
 <h3>More projects &amp; experiments</h3>
 
 <table>
-<tr><th align="left">Project</th><th align="left">What it is</th></tr>
+<tr><th colspan="2" align="left">Everyday apps</th></tr>
 <tr>
-<td><a href="https://github.com/Soul-Ninja/nextdrop"><b>NextDrop</b></a></td>
+<td width="22%"><a href="https://github.com/Soul-Ninja/nextdrop"><b>NextDrop</b></a></td>
 <td>Movie release radar for India, from theatres to home. Tracks theatrical, digital and subscription dates with supporting evidence and a local watchlist. <a href="https://getnextdrop.vercel.app">Visit the site</a>.</td>
-</tr>
-<tr>
-<td><a href="https://github.com/Soul-Ninja/ninjavault"><b>NinjaVault</b></a></td>
-<td>Free developer packs for open-source newcomers: a Graphify setup guide, a repo-mapping AI prompt and a first-PR checklist. <a href="https://ninjavault.pages.dev">Visit the site</a>.</td>
-</tr>
-<tr>
-<td><a href="https://github.com/Soul-Ninja/Debunkit"><b>Debunkit</b></a></td>
-<td>Checks headlines, articles and URLs against web evidence with AI verdicts and a local ML/NLP fallback. <a href="https://debunk-it.vercel.app/">Visit the site</a>.</td>
-</tr>
-<tr>
-<td><a href="https://github.com/Soul-Ninja/mash-os-project"><b>MASH</b></a></td>
-<td>Educational Unix shell in Python with real process execution, pipelines, job control and a live Linux process dashboard.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Soul-Ninja/sagebook"><b>Sagebook</b></a></td>
 <td>Mobile-first PWA for block-based recipes, taste-aware scaling, hands-free cooking, URL/YouTube imports and party planning.</td>
 </tr>
+<tr><th colspan="2" align="left">Applied AI</th></tr>
+<tr>
+<td><a href="https://github.com/Soul-Ninja/Debunkit"><b>Debunkit</b></a></td>
+<td>Checks headlines, articles and URLs against web evidence with AI verdicts and a local ML/NLP fallback. <a href="https://debunk-it.vercel.app/">Visit the site</a>.</td>
+</tr>
+<tr><th colspan="2" align="left">Systems &amp; web</th></tr>
+<tr>
+<td><a href="https://github.com/Soul-Ninja/mash-os-project"><b>MASH</b></a></td>
+<td>Educational Unix shell in Python with real process execution, pipelines, job control and a live Linux process dashboard.</td>
+</tr>
 <tr>
 <td><a href="https://github.com/Soul-Ninja/Soul-Ninja.github.io"><b>Personal portfolio</b></a></td>
 <td>My portfolio and classified threat console. <a href="https://soul-ninja.github.io/">Visit the site</a>.</td>
-</tr>
-<tr>
-<td><a href="https://github.com/Soul-Ninja/fdr-shield"><b>FDR Shield</b></a></td>
-<td>SIH 2026 team project for FDR document verification, maturity monitoring and renewal alerts. <a href="https://soul-ninja.github.io/fdr-shield/">Visit the site</a>.</td>
 </tr>
 </table>
 
