@@ -26,7 +26,7 @@ tools that work offline, say what they do, and carry no dark patterns.
 </p>
 
 <p>
-<b>Now shipping</b> APIGuard &nbsp;·&nbsp; <b>Now learning</b> LLM pipelines, NLP, graph algorithms, OS internals &nbsp;·&nbsp; <b>Open to</b> collaborations
+<b>Now shipping</b> NextDrop and Sagebook &nbsp;·&nbsp; <b>Now learning</b> LLM pipelines, NLP, graph algorithms, OS internals &nbsp;·&nbsp; <b>Open to</b> collaborations
 </p>
 
 <br />
@@ -74,6 +74,14 @@ tools that work offline, say what they do, and carry no dark patterns.
 <table>
 <tr><th align="left">Project</th><th align="left">What it is</th></tr>
 <tr>
+<td><a href="https://github.com/Soul-Ninja/nextdrop"><b>NextDrop</b></a></td>
+<td>Movie release radar for India, from theatres to home. Tracks theatrical, digital and subscription dates with supporting evidence and a local watchlist. <a href="https://getnextdrop.vercel.app">Visit the site</a>.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Soul-Ninja/ninjavault"><b>NinjaVault</b></a></td>
+<td>Free developer packs for open-source newcomers: a Graphify setup guide, a repo-mapping AI prompt and a first-PR checklist. <a href="https://ninjavault.pages.dev">Visit the site</a>.</td>
+</tr>
+<tr>
 <td><a href="https://github.com/Soul-Ninja/Debunkit"><b>Debunkit</b></a></td>
 <td>Checks headlines, articles and URLs against web evidence with AI verdicts and a local ML/NLP fallback. <a href="https://debunk-it.vercel.app/">Visit the site</a>.</td>
 </tr>
@@ -83,7 +91,7 @@ tools that work offline, say what they do, and carry no dark patterns.
 </tr>
 <tr>
 <td><a href="https://github.com/Soul-Ninja/sagebook"><b>Sagebook</b></a></td>
-<td>Mobile-first PWA for modular block-based recipes, smart scaling and hands-free cooking.</td>
+<td>Mobile-first PWA for block-based recipes, taste-aware scaling, hands-free cooking, URL/YouTube imports and party planning.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/Soul-Ninja/Soul-Ninja.github.io"><b>Personal portfolio</b></a></td>
@@ -115,11 +123,17 @@ tools that work offline, say what they do, and carry no dark patterns.
 <img src="https://img.shields.io/badge/Flask-e8e3da?style=for-the-badge&logo=flask&logoColor=d4474e" alt="Flask" />
 <img src="https://img.shields.io/badge/FastAPI-e8e3da?style=for-the-badge&logo=fastapi&logoColor=d4474e" alt="FastAPI" />
 <img src="https://img.shields.io/badge/React-e8e3da?style=for-the-badge&logo=react&logoColor=d4474e" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-e8e3da?style=for-the-badge&logo=nextdotjs&logoColor=d4474e" alt="Next.js" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-e8e3da?style=for-the-badge&logo=tailwindcss&logoColor=d4474e" alt="Tailwind CSS" />
 <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-e8e3da?style=for-the-badge&logo=html5&logoColor=d4474e" alt="HTML and CSS" />
 <br />
 <img src="https://img.shields.io/badge/PostgreSQL-e8e3da?style=for-the-badge&logo=postgresql&logoColor=d4474e" alt="PostgreSQL" />
 <img src="https://img.shields.io/badge/Supabase-e8e3da?style=for-the-badge&logo=supabase&logoColor=d4474e" alt="Supabase" />
 <img src="https://img.shields.io/badge/SQLite-e8e3da?style=for-the-badge&logo=sqlite&logoColor=d4474e" alt="SQLite" />
+<img src="https://img.shields.io/badge/Firebase-e8e3da?style=for-the-badge&logo=firebase&logoColor=d4474e" alt="Firebase" />
+<br />
+<img src="https://img.shields.io/badge/Cloudflare-e8e3da?style=for-the-badge&logo=cloudflare&logoColor=d4474e" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/Vercel-e8e3da?style=for-the-badge&logo=vercel&logoColor=d4474e" alt="Vercel" />
 <img src="https://img.shields.io/badge/Git-e8e3da?style=for-the-badge&logo=git&logoColor=d4474e" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub%20Actions-e8e3da?style=for-the-badge&logo=githubactions&logoColor=d4474e" alt="GitHub Actions" />
 </p>
