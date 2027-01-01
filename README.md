@@ -36,7 +36,7 @@ tools that work offline, say what they do, and carry no dark patterns.
   <img src="./assets/h-releases-smooth.gif" alt="Releases" width="100%" />
 </picture>
 
-<p><b>Selected work</b><br />Six projects across software testing, API security, zero-knowledge DeFi and everyday apps.</p>
+<p><b>Latest work</b><br />Website testing, film and anime release dates, and a cookbook that chats.</p>
 
 <table>
 <tr>
@@ -47,10 +47,10 @@ tools that work offline, say what they do, and carry no dark patterns.
 <a href="https://github.com/Soul-Ninja/Argus"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="Argus source" /></a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/Soul-Ninja/APIGuard"><img src="./assets/p-apiguard-v2.svg" alt="APIGuard — API security" width="100%" /></a>
-<p>Finds API authorization flaws using resource graphs.<br />Runs locally or in CI, with evidence and SARIF reports.</p>
-<a href="https://soul-ninja.github.io/APIGuard/"><img src="https://img.shields.io/badge/LAUNCH-d4474e?style=for-the-badge" alt="Launch APIGuard" /></a>
-<a href="https://github.com/Soul-Ninja/APIGuard"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="APIGuard source" /></a>
+<a href="https://github.com/Soul-Ninja/nextdrop"><img src="./assets/p-nextdrop-v1.svg" alt="NextDrop — film and series releases" width="100%" /></a>
+<p>Follows films and series from cinemas to streaming.<br />Built for India, with countdowns in your time zone.</p>
+<a href="https://getnextdrop.vercel.app"><img src="https://img.shields.io/badge/LAUNCH-d4474e?style=for-the-badge" alt="Launch NextDrop" /></a>
+<a href="https://github.com/Soul-Ninja/nextdrop"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="NextDrop source" /></a>
 </td>
 </tr>
 <tr>
@@ -59,20 +59,6 @@ tools that work offline, say what they do, and carry no dark patterns.
 <p>Write recipes by chat and scale them for any crowd.<br />Cooks hands-free with timers, and works offline.</p>
 <a href="https://sagebook.pages.dev"><img src="https://img.shields.io/badge/LAUNCH-d4474e?style=for-the-badge" alt="Launch Sagebook" /></a>
 <a href="https://github.com/Soul-Ninja/sagebook"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="Sagebook source" /></a>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/Soul-Ninja/nexus-zkvm"><img src="./assets/p-nexus-zkvm-v2.svg" alt="Nexus-ZKVM — ZK DeFi agent" width="100%" /></a>
-<p>Simulate-only Arbitrum DeFi agent with RISC Zero zkVM proofs.<br />Proves every trade obeyed its hidden risk policy.</p>
-<a href="https://soul-ninja.github.io/nexus-zkvm/"><img src="https://img.shields.io/badge/LAUNCH-d4474e?style=for-the-badge" alt="Launch Nexus-ZKVM" /></a>
-<a href="https://github.com/Soul-Ninja/nexus-zkvm"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="Nexus-ZKVM source" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/Soul-Ninja/Ledgio"><img src="./assets/p-ledgio-v2.svg" alt="Ledgio — private finance" width="100%" /></a>
-<p>Private, offline-first budgeting for everyday finances.<br />Tracks spending, savings goals and loans, with cloud sync.</p>
-<a href="https://ledgio.pages.dev/"><img src="https://img.shields.io/badge/LAUNCH-d4474e?style=for-the-badge" alt="Launch Ledgio" /></a>
-<a href="https://github.com/Soul-Ninja/Ledgio"><img src="https://img.shields.io/badge/SOURCE-e8e3da?style=for-the-badge&logo=github&logoColor=0c0e13" alt="Ledgio source" /></a>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://github.com/Soul-Ninja/nextsaga"><img src="./assets/p-nextsaga-v2.svg" alt="Nextsaga — anime release radar" width="100%" /></a>
@@ -85,10 +71,19 @@ tools that work offline, say what they do, and carry no dark patterns.
 <h3>More projects &amp; experiments</h3>
 
 <table>
+<tr><th colspan="2" align="left">Security &amp; zero-knowledge</th></tr>
+<tr>
+<td width="22%"><a href="https://github.com/Soul-Ninja/APIGuard"><b>APIGuard</b></a></td>
+<td>Finds API authorization flaws using resource graphs. Runs locally or in CI, with evidence and SARIF reports. <a href="https://soul-ninja.github.io/APIGuard/">Visit the site</a>.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Soul-Ninja/nexus-zkvm"><b>Nexus-ZKVM</b></a></td>
+<td>Simulate-only Arbitrum DeFi agent with RISC Zero zkVM proofs that every trade obeyed its hidden risk policy. <a href="https://soul-ninja.github.io/nexus-zkvm/">Visit the site</a>.</td>
+</tr>
 <tr><th colspan="2" align="left">Everyday apps</th></tr>
 <tr>
-<td width="22%"><a href="https://github.com/Soul-Ninja/nextdrop"><b>NextDrop</b></a></td>
-<td>Release radar for India that follows films and series from cinemas to streaming, with countdowns in your time zone, a personal watchlist and explained recommendations. <a href="https://getnextdrop.vercel.app">Visit the site</a>.</td>
+<td><a href="https://github.com/Soul-Ninja/Ledgio"><b>Ledgio</b></a></td>
+<td>Private, offline-first budgeting that tracks spending, savings goals and loans, with cloud sync. <a href="https://ledgio.pages.dev/">Visit the site</a>.</td>
 </tr>
 <tr><th colspan="2" align="left">Applied AI</th></tr>
 <tr>
