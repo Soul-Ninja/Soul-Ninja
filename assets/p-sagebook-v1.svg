@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180" role="img" aria-label="Sagebook — AI cookbook">
+<title>Sagebook — AI cookbook</title>
+<rect width="600" height="180" fill="#0c0e13"/>
+<path d="M32.0 0.0 L11.3 0.0 L4.4 6.9 L4.4 20.7 L32.0 20.7 L32.0 34.5 L25.1 41.4 L4.4 41.4 M43.3 41.4 L43.3 6.9 L50.2 0.0 L70.9 0.0 L70.9 41.4 M43.3 24.8 L70.9 24.8 M109.7 0.0 L89.0 0.0 L82.1 6.9 L82.1 41.4 L109.7 41.4 L109.7 23.0 L97.3 23.0 M148.6 0.0 L121.0 0.0 L121.0 41.4 L148.6 41.4 M121.0 20.7 L143.1 20.7 M159.9 0.0 L180.6 0.0 L187.5 6.9 L187.5 13.8 L180.6 20.7 L187.5 27.6 L187.5 34.5 L180.6 41.4 L159.9 41.4 Z M159.9 20.7 L180.6 20.7 M205.6 0.0 L226.3 0.0 L226.3 34.5 L219.4 41.4 L198.7 41.4 L198.7 6.9 Z M244.5 0.0 L265.2 0.0 L265.2 34.5 L258.3 41.4 L237.6 41.4 L237.6 6.9 Z M276.5 0.0 L276.5 41.4 M304.1 0.0 L279.2 20.7 L304.1 41.4" transform="translate(34 44) skewX(-10)" fill="none" stroke="#e8e3da" stroke-width="8.8" stroke-linejoin="miter" stroke-miterlimit="2.2" stroke-linecap="square"/>
+<rect x="26" y="116" width="165.1" height="27" fill="#e8e3da"/>
+<path d="M1.3 15.6 L1.3 2.6 L3.9 0.0 L11.7 0.0 L11.7 15.6 M1.3 9.4 L11.7 9.4 M15.9 0.0 L15.9 15.6 M39.3 0.0 L31.5 0.0 L28.9 2.6 L28.9 15.6 L36.7 15.6 L39.3 13.0 M46.1 0.0 L53.9 0.0 L53.9 13.0 L51.3 15.6 L43.5 15.6 L43.5 2.6 Z M60.7 0.0 L68.5 0.0 L68.5 13.0 L65.9 15.6 L58.1 15.6 L58.1 2.6 Z M72.8 0.0 L72.8 15.6 M83.2 0.0 L73.8 7.8 L83.2 15.6 M87.4 0.0 L95.2 0.0 L97.8 2.6 L97.8 5.2 L95.2 7.8 L97.8 10.4 L97.8 13.0 L95.2 15.6 L87.4 15.6 Z M87.4 7.8 L95.2 7.8 M104.7 0.0 L112.5 0.0 L112.5 13.0 L109.9 15.6 L102.1 15.6 L102.1 2.6 Z M119.3 0.0 L127.1 0.0 L127.1 13.0 L124.5 15.6 L116.7 15.6 L116.7 2.6 Z M131.4 0.0 L131.4 15.6 M141.8 0.0 L132.4 7.8 L141.8 15.6" transform="translate(38.4 122) skewX(-10)" fill="none" stroke="#0c0e13" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="2.2" stroke-linecap="square"/>
+<g fill="none" stroke="#e8e3da" stroke-width="3" stroke-linejoin="miter">
+  <path d="M484 60L468 48H396V130H468L484 142L500 130H572V48H500ZM484 60V142"/>
+  <path d="M512 66H558M512 82H548M512 98H558M512 114H536"/>
+  <path d="M412 88H460V104L452 114H420L412 104ZM404 92H412M460 92H468"/>
+</g>
+<g fill="none" stroke="#d4474e" stroke-width="4">
+  <path d="M424 80V72L430 66V58M442 80V72L448 66V58"/>
+  <path d="M544 114H558"/>
+</g>
+<rect x="2.5" y="2.5" width="595" height="175" fill="none" stroke="#e8e3da" stroke-width="5"/>
+</svg>

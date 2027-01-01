@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180" role="img" aria-label="Argus — website QA">
+<title>Argus — website QA</title>
+<rect width="600" height="180" fill="#0c0e13"/>
+<path d="M4.4 41.4 L4.4 6.9 L11.3 0.0 L32.0 0.0 L32.0 41.4 M4.4 24.8 L32.0 24.8 M43.3 41.4 L43.3 0.0 L70.9 0.0 L70.9 22.1 L43.3 22.1 M54.3 22.1 L70.9 41.4 M109.7 0.0 L89.0 0.0 L82.1 6.9 L82.1 41.4 L109.7 41.4 L109.7 23.0 L97.3 23.0 M121.0 0.0 L121.0 41.4 L141.7 41.4 L148.6 34.5 L148.6 0.0 M187.5 0.0 L166.8 0.0 L159.9 6.9 L159.9 20.7 L187.5 20.7 L187.5 34.5 L180.6 41.4 L159.9 41.4" transform="translate(34 44) skewX(-10)" fill="none" stroke="#e8e3da" stroke-width="8.8" stroke-linejoin="miter" stroke-miterlimit="2.2" stroke-linecap="square"/>
+<rect x="26" y="116" width="154.1" height="27" fill="#e8e3da"/>
+<path d="M1.3 0.0 L1.3 15.6 L7.8 7.3 L14.3 15.6 L14.3 0.0 M28.9 0.0 L18.5 0.0 L18.5 15.6 L28.9 15.6 M18.5 7.8 L26.9 7.8 M33.2 0.0 L41.0 0.0 L43.6 2.6 L43.6 5.2 L41.0 7.8 L43.6 10.4 L43.6 13.0 L41.0 15.6 L33.2 15.6 Z M33.2 7.8 L41.0 7.8 M58.2 0.0 L50.4 0.0 L47.8 2.6 L47.8 7.8 L58.2 7.8 L58.2 13.0 L55.6 15.6 L47.8 15.6 M62.5 0.0 L62.5 15.6 M66.7 0.0 L77.1 0.0 M71.9 0.0 L71.9 15.6 M91.8 0.0 L81.4 0.0 L81.4 15.6 L91.8 15.6 M81.4 7.8 L89.7 7.8 M107.3 0.0 L115.1 0.0 L115.1 13.0 L112.5 15.6 L104.7 15.6 L104.7 2.6 Z M110.9 10.4 L116.1 17.2 M120.4 15.6 L120.4 2.6 L123.0 0.0 L130.8 0.0 L130.8 15.6 M120.4 9.4 L130.8 9.4" transform="translate(38.4 122) skewX(-10)" fill="none" stroke="#0c0e13" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="2.2" stroke-linecap="square"/>
+<g fill="none" stroke="#e8e3da" stroke-width="3" stroke-linejoin="miter">
+  <rect x="380" y="38" width="196" height="104"/>
+  <path d="M380 60H576M392 49H398M406 49H412M420 49H426"/>
+  <path d="M400 101L440 75H476L516 101L476 127H440Z"/>
+  <circle cx="458" cy="101" r="17"/>
+  <path d="M534 78H562M534 94H562"/>
+</g>
+<g fill="none" stroke="#d4474e" stroke-width="4">
+  <circle cx="458" cy="101" r="5" fill="#d4474e"/>
+  <path d="M540 110L556 126M556 110L540 126"/>
+</g>
+<rect x="2.5" y="2.5" width="595" height="175" fill="none" stroke="#e8e3da" stroke-width="5"/>
+</svg>
